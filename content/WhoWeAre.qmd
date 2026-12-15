@@ -20,7 +20,7 @@ We are also working with data analysts and scientists from NOAA's Cooperative In
 -   Timothy Rowell, SEFSC Rep
 -   Carrie Wall Bell, NCEI Rep
 -   Derek Bolser, OST Rep
--   John Hare, NOAA Science Board Sponsor
+-   Jon Hare, NOAA Science Board Sponsor
 -   David Demer, OST Sponsor
 
 ### Collaborators:

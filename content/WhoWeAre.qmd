@@ -2,7 +2,7 @@
 title: Meet the Team
 ---
 
-![AA-SI at NCEI in Boulder, CO in April 2026](../images/AA-SI_Workshop_2026-2.jpg)
+![AA-SI at NCEI in Boulder, CO in April 2026. From left to right: Mike Ryan, Patrick Ressler, Brett Layman, Beth Phillips, Dominic Bashford, Mike Jech, Allison White, Monireh ‘Niki’ Dabaghchian, Timothy Rowell, Carrie Wall Bell, Reka Domokos, David Demer, Elias Capriles, Josiah Renfree, Hannan Khan.](../images/AA-SI_Workshop_2026-2.jpg)
 
 We are scientists from [NOAA Fisheries Science Centers](https://www.fisheries.noaa.gov/contact-directory/science-centers) around the country including Northeast, Southeast, Southwest, Northwest, Alaska, and Pacific Islands, NOAA's Office of Science and Technology ([OST](https://www.fisheries.noaa.gov/about/office-science-and-technology)) and NOAA's National Center for Environmental Information ([NCEI](https://www.ncei.noaa.gov/about-us)).
 

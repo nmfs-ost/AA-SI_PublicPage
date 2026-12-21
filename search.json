@@ -20,6 +20,36 @@
     ]
   },
   {
+    "objectID": "content/WhoWeAre.html",
+    "href": "content/WhoWeAre.html",
+    "title": "Meet the Team",
+    "section": "",
+    "text": "AA-SI at NCEI in Boulder, CO in April 2026. From left to right: Mike Ryan, Patrick Ressler, Brett Layman, Beth Phillips, Dominic Bashford, Mike Jech, Allison White, Monireh ‘Niki’ Dabaghchian, Timothy Rowell, Carrie Wall Bell, Reka Domokos, David Demer, Elias Capriles, Josiah Renfree, Hannan Khan.\n\n\nWe are scientists from NOAA Fisheries Science Centers around the country including Northeast, Southeast, Southwest, Northwest, Alaska, and Pacific Islands, NOAA’s Office of Science and Technology (OST) and NOAA’s National Center for Environmental Information (NCEI).\nWe are partnering with NOAA’s Office of Marine and Aviation Operations (OMAO), and Office of the Chief Information Officer (OCIO) to advance “ship-to-shore” data capabilities including cloud storage and cloud computing.\nWe are also working with data analysts and scientists from NOAA’s Cooperative Institutes including University of Colorado Boulder (CIRES), University of Washington (CICOES), and University of California (CIMEAS).\n\nTeam Members:\n\nMike Jech, NEFSC, SI Lead\nReka Domokos, PIFSC Rep\nElizabeth Phillips, NWFSC Rep\nJosiah Renfree, SWFSC Rep\nPatrick Ressler, AFSC Rep\nTimothy Rowell, SEFSC Rep\nCarrie Wall Bell, NCEI Rep\nDerek Bolser, OST Rep\nJon Hare, NOAA Science Board Sponsor\nDavid Demer, OST Sponsor\n\n\n\nCollaborators:\n\nWu-Jung Lee, University of Washington, Applied Physics Lab\nValentina Staneva, University of Washington, eScience Institute\nChris Bassett, University of Washington, Applied Physics Lab\nMike Ryan, contractor with NEFSC\nMonireh ‘Niki’ Dabaghchian, contractor with PIFSC\nDominic Bashford, affiliate with NWFSC\nElias Capriles, affiliate with SWFSC\nBrett Layman, affiliate with NEFSC\nAllison White, affiliate with SEFSC",
+    "crumbs": [
+      "Who We Are"
+    ]
+  },
+  {
+    "objectID": "content/onboarding.html",
+    "href": "content/onboarding.html",
+    "title": "New Employee Onboarding",
+    "section": "",
+    "text": "What to expect in the first 1 to 7 days\nAs you get onboarded through NOAA and/or a Cooperative Institute (CI) or contractor, you will have to go through numerous approvals, appointments and introductions during your initial days. This may feel overwhelming, and there may be delays getting fully onboarded. Have patience! As each day passes you will make progress getting your NOAA credentials setup - these will give you access to the building, your NOAA computer, necessary network servers, VPN, and other networks and websites. You will also start to get up to speed on the acoustic data you’ll be working with. There are several required training courses that you will need to take online (see below) and, for CI hires, several Cooperative Institute forms to complete that the team will walk you through.\nIn short, It’s a lot of paperwork, learning, waiting, and a bit of doing.\n\n\nWhat to expect in the first month\nAs access to all things NOAA and CI are worked out, you should be well on your way to learning the tasks of the job, feeling integrated with the team and meeting others in the office and virtually.\nThroughout this month, you will be given a lot of information, so finding ways to document it, organize it, and reference it will be very beneficial. The team has a couple of tools along with existing documentation - your help using (and testing) these tools, providing feedback for what could be better, and additional information that is needed are always appreciated.\n\n\nThings to configure\nPlease review these Onboarding Guidelines so you know you are on the right track. Work with your NOAA Fisheries representatives, IT team, and others involved with the onboarding process to ask questions, clarify the process, and provide updates as steps are completed.\n\n\nTraining\nAs a NOAA affiliate, there are several training courses that you need to complete:\n\nNOAA training: NOAA IT Security Awareness\nNOAA training: Records Management Course 101\nCI training: Discrimination and Harassment\nCI training: Introduction to Export Controls\nEach CI may have different required trainings; work with your NOAA POC to ensure they are completed in a timely fashion.\n\n\n\nNOAA Enterprise GitHub\nThis AA-SI GitHub site is public, but to access and work in the repositories (e.g., view, push/pull) a person needs to have a NOAA GitHub Enterprise License. To start, follow this link to fill out the request form, learn more about NOAA GitHub Enterprise Licenses, and find out Science Center-specific procedures.",
+    "crumbs": [
+      "New Employee Onboarding"
+    ]
+  },
+  {
+    "objectID": "content/activities.html",
+    "href": "content/activities.html",
+    "title": "AA-SI Activities",
+    "section": "",
+    "text": "We have four unique but related activities within the AA-SI, each focusing on a different aspect of our vision:\n\nActivity A: Echo Classification\nDevelop advanced analytical methods for echo classification, including supervised and unsupervised machine learning, bayesian modeling, and other semi- or fully automated approaches\n\n\nActivity B: Validated Data\nAssemble training datasets from validated, historical echo sounder and co-variate data for use in automated echo classification models. Each NOAA Fisheries Science Center has identified a dataset focus on initially, as well as co-variate data to support echo classification. Co-variate data includes information about trawl catches (fish species identification, length and age), oceanography (temperature, salinity, oxygen, currents), location (latitude, longitude, depth in the water column), bathymetry (seafloor depth, slope, substrate type), as well as possibly environmental DNA (species presence, abundance) and underwater camera footage (species presence, abundance).\n\n\nActivity C: Cloud Storage and Computing\nWith support from NOAA’s Cloud Strategy Initiative, work towards moving data into a structured cloud-based storage solution, and develop cloud-based computing capabilities to efficiently process active acoustic datasets.\n\n\nActivity D: Satellite Communications\nSupport greater ship-to-shore data transfers through the procurement of high-bandwidth satellite communications in coordination with OMAO, to increase access to near-real time active acoustic data during at-sea data collections, allowing for\nFinally, we aim to continue testing, refining, and implementing these automated echo classification tools in support of reducing bias and improving efficiencies in NOAA Fisheries stock assessments",
+    "crumbs": [
+      "AA-SI Activities"
+    ]
+  },
+  {
     "objectID": "content/GCPworkstations.html",
     "href": "content/GCPworkstations.html",
     "title": "Google Cloud Workstations",
@@ -74,17 +104,6 @@
     "title": "Google Cloud Workstations",
     "section": "",
     "text": "You will need a series of Google Cloud packages to interact with the workstations and storage. 1. &gt; sudo apt-get update 2. gcloud CLI 1. &gt; sudo apt-get install google-cloud-cli 2. This can take a while 3. I first tried using the instructions but ran into errors. One problem was adding different repositories to the /etc/apt/sources.list.d/sources.list file (in Installation steps 1 and 2). 4. Install these as well: 1. &gt; pip install –upgrade google-cloud-vision 2. &gt; pip install –upgrade google-api-python-client 3. &gt; pip install –upgrade google-cloud-storage 4. &gt; pip install gcsfs 5. &gt; pip install –upgrade google-cloud-bigquery"
-  },
-  {
-    "objectID": "content/ActivityD.html",
-    "href": "content/ActivityD.html",
-    "title": "Activity D - Satellite Communications",
-    "section": "",
-    "text": "Satellite Communication:\nWe will install additional hardware and pay a monthly fee to use Starlink on OMAO platforms for scientific purposes. We will demonstrate a use case in the IRA period, after which leadership can evaluate the utility of continuing to fund high-bandwidth satellite communication to deployed acoustic instruments and near real time data sharing.",
-    "crumbs": [
-      "AA-SI Activities",
-      "Satellite Communications"
-    ]
   },
   {
     "objectID": "content/background.html",
@@ -147,6 +166,17 @@
     ]
   },
   {
+    "objectID": "content/ActivityC.html",
+    "href": "content/ActivityC.html",
+    "title": "Activity C - Cloud Storage and Computing",
+    "section": "",
+    "text": "Cloud Storage and Computing:\nOur cloud infrastructure needs consist of data storage and computing time for processing, analysis, and analytical software development. Our budget accounts for storage requested by each FSC per year. We plan to store data in FSC buckets and use NCEI to archive and store historical data, which can be accessed via Amazon Web Service (AWS). Data computing costs consist of two virtual machine instances per Center.",
+    "crumbs": [
+      "AA-SI Activities",
+      "Cloud Storage and Computing"
+    ]
+  },
+  {
     "objectID": "content/ActivityB.html",
     "href": "content/ActivityB.html",
     "title": "Activity B - Validated Data",
@@ -155,6 +185,17 @@
     "crumbs": [
       "AA-SI Activities",
       "Validated Data"
+    ]
+  },
+  {
+    "objectID": "content/ActivityA.html",
+    "href": "content/ActivityA.html",
+    "title": "Activity A - Echo Classification",
+    "section": "",
+    "text": "Develop advanced analytical methods for echo classification\nEcho classification is the process of assigning acoustic backscatter to a category that is meaningful to the person using the data. Classification ideally assigns backscatter to species-level taxa, but includes classification to lower taxonomic-levels, trophic levels, or acoustic scattering types. Routine processes developed at each Science Center are still time consuming and not directly transferable to automated, real-time decision making that could greatly improve survey capabilities using autonomous platforms, and they do not currently take full advantage of emerging sources of wide-bandwidth technology across a full spectrum from low-frequencies to echosounders to acoustic-cameras. We will revolutionize echo classification by developing processing techniques and building a cloud-based framework that will promote development and implementation of advanced analytical methods to classify backscatter to the lowest taxonomic level possible in near-real time.",
+    "crumbs": [
+      "AA-SI Activities",
+      "Echo Classification"
     ]
   },
   {
@@ -172,34 +213,14 @@
     "text": "Our Google workspace has computing environments (i.e., workstations) and a storage bucket. These have been set up by Josh Lee (joshua.lee@noaa.gov) and Ed Rodgers (ed.rodgers@noaa.gov) from NOAA’s Cloud Program Office. Our intitial workstations were “test” stations and we are in the process of building our “permanent” stations. This document provides details on how to set up the workstation and connect to the storage bucket."
   },
   {
-    "objectID": "content/onboarding.html",
-    "href": "content/onboarding.html",
-    "title": "New Employee Onboarding",
+    "objectID": "content/ActivityD.html",
+    "href": "content/ActivityD.html",
+    "title": "Activity D - Satellite Communications",
     "section": "",
-    "text": "What to expect in the first 1 to 7 days\nAs you get onboarded through NOAA and/or a Cooperative Institute (CI) or contractor, you will have to go through numerous approvals, appointments and introductions during your initial days. This may feel overwhelming, and there may be delays getting fully onboarded. Have patience! As each day passes you will make progress getting your NOAA credentials setup - these will give you access to the building, your NOAA computer, necessary network servers, VPN, and other networks and websites. You will also start to get up to speed on the acoustic data you’ll be working with. There are several required training courses that you will need to take online (see below) and, for CI hires, several Cooperative Institute forms to complete that the team will walk you through.\nIn short, It’s a lot of paperwork, learning, waiting, and a bit of doing.\n\n\nWhat to expect in the first month\nAs access to all things NOAA and CI are worked out, you should be well on your way to learning the tasks of the job, feeling integrated with the team and meeting others in the office and virtually.\nThroughout this month, you will be given a lot of information, so finding ways to document it, organize it, and reference it will be very beneficial. The team has a couple of tools along with existing documentation - your help using (and testing) these tools, providing feedback for what could be better, and additional information that is needed are always appreciated.\n\n\nThings to configure\nPlease review these Onboarding Guidelines so you know you are on the right track. Work with your NOAA Fisheries representatives, IT team, and others involved with the onboarding process to ask questions, clarify the process, and provide updates as steps are completed.\n\n\nTraining\nAs a NOAA affiliate, there are several training courses that you need to complete:\n\nNOAA training: NOAA IT Security Awareness\nNOAA training: Records Management Course 101\nCI training: Discrimination and Harassment\nCI training: Introduction to Export Controls\nEach CI may have different required trainings; work with your NOAA POC to ensure they are completed in a timely fashion.\n\n\n\nNOAA Enterprise GitHub\nThis AA-SI GitHub site is public, but to access and work in the repositories (e.g., view, push/pull) a person needs to have a NOAA GitHub Enterprise License. To start, follow this link to fill out the request form, learn more about NOAA GitHub Enterprise Licenses, and find out Science Center-specific procedures.",
-    "crumbs": [
-      "New Employee Onboarding"
-    ]
-  },
-  {
-    "objectID": "content/ActivityA.html",
-    "href": "content/ActivityA.html",
-    "title": "Activity A - Echo Classification",
-    "section": "",
-    "text": "Develop advanced analytical methods for echo classification\nEcho classification is the process of assigning acoustic backscatter to a category that is meaningful to the person using the data. Classification ideally assigns backscatter to species-level taxa, but includes classification to lower taxonomic-levels, trophic levels, or acoustic scattering types. Routine processes developed at each Science Center are still time consuming and not directly transferable to automated, real-time decision making that could greatly improve survey capabilities using autonomous platforms, and they do not currently take full advantage of emerging sources of wide-bandwidth technology across a full spectrum from low-frequencies to echosounders to acoustic-cameras. We will revolutionize echo classification by developing processing techniques and building a cloud-based framework that will promote development and implementation of advanced analytical methods to classify backscatter to the lowest taxonomic level possible in near-real time.",
+    "text": "Satellite Communication:\nWe will install additional hardware and pay a monthly fee to use Starlink on OMAO platforms for scientific purposes. We will demonstrate a use case in the IRA period, after which leadership can evaluate the utility of continuing to fund high-bandwidth satellite communication to deployed acoustic instruments and near real time data sharing.",
     "crumbs": [
       "AA-SI Activities",
-      "Echo Classification"
-    ]
-  },
-  {
-    "objectID": "content/activities.html",
-    "href": "content/activities.html",
-    "title": "AA-SI Activities",
-    "section": "",
-    "text": "We have four unique but related activities within the AA-SI, each focusing on a different aspect of our vision:\n\nActivity A: Echo Classification\nDevelop advanced analytical methods for echo classification, including supervised and unsupervised machine learning, bayesian modeling, and other semi- or fully automated approaches\n\n\nActivity B: Validated Data\nAssemble training datasets from validated, historical echo sounder and co-variate data for use in automated echo classification models. Each NOAA Fisheries Science Center has identified a dataset focus on initially, as well as co-variate data to support echo classification. Co-variate data includes information about trawl catches (fish species identification, length and age), oceanography (temperature, salinity, oxygen, currents), location (latitude, longitude, depth in the water column), bathymetry (seafloor depth, slope, substrate type), as well as possibly environmental DNA (species presence, abundance) and underwater camera footage (species presence, abundance).\n\n\nActivity C: Cloud Storage and Computing\nWith support from NOAA’s Cloud Strategy Initiative, work towards moving data into a structured cloud-based storage solution, and develop cloud-based computing capabilities to efficiently process active acoustic datasets.\n\n\nActivity D: Satellite Communications\nSupport greater ship-to-shore data transfers through the procurement of high-bandwidth satellite communications in coordination with OMAO, to increase access to near-real time active acoustic data during at-sea data collections, allowing for\nFinally, we aim to continue testing, refining, and implementing these automated echo classification tools in support of reducing bias and improving efficiencies in NOAA Fisheries stock assessments",
-    "crumbs": [
-      "AA-SI Activities"
+      "Satellite Communications"
     ]
   },
   {
@@ -264,26 +285,5 @@
     "title": "netCDF4 Acoustic Data Format",
     "section": "netCDF4 - EK500",
     "text": "netCDF4 - EK500"
-  },
-  {
-    "objectID": "content/ActivityC.html",
-    "href": "content/ActivityC.html",
-    "title": "Activity C - Cloud Storage and Computing",
-    "section": "",
-    "text": "Cloud Storage and Computing:\nOur cloud infrastructure needs consist of data storage and computing time for processing, analysis, and analytical software development. Our budget accounts for storage requested by each FSC per year. We plan to store data in FSC buckets and use NCEI to archive and store historical data, which can be accessed via Amazon Web Service (AWS). Data computing costs consist of two virtual machine instances per Center.",
-    "crumbs": [
-      "AA-SI Activities",
-      "Cloud Storage and Computing"
-    ]
-  },
-  {
-    "objectID": "content/WhoWeAre.html",
-    "href": "content/WhoWeAre.html",
-    "title": "Meet the Team",
-    "section": "",
-    "text": "AA-SI at NCEI in Boulder, CO in April 2026. From left to right: Mike Ryan, Patrick Ressler, Brett Layman, Beth Phillips, Dominic Bashford, Mike Jech, Allison White, Monireh ‘Niki’ Dabaghchian, Timothy Rowell, Carrie Wall Bell, Reka Domokos, David Demer, Elias Capriles, Josiah Renfree, Hannan Khan.\n\n\nWe are scientists from NOAA Fisheries Science Centers around the country including Northeast, Southeast, Southwest, Northwest, Alaska, and Pacific Islands, NOAA’s Office of Science and Technology (OST) and NOAA’s National Center for Environmental Information (NCEI).\nWe are partnering with NOAA’s Office of Marine and Aviation Operations (OMAO), and Office of the Chief Information Officer (OCIO) to advance “ship-to-shore” data capabilities including cloud storage and cloud computing.\nWe are also working with data analysts and scientists from NOAA’s Cooperative Institutes including University of Colorado Boulder (CIRES), University of Washington (CICOES), and University of California (CIMEAS).\n\nTeam Members:\n\nMike Jech, NEFSC, SI Lead\nReka Domokos, PIFSC Rep\nElizabeth Phillips, NWFSC Rep\nJosiah Renfree, SWFSC Rep\nPatrick Ressler, AFSC Rep\nTimothy Rowell, SEFSC Rep\nCarrie Wall Bell, NCEI Rep\nDerek Bolser, OST Rep\nJon Hare, NOAA Science Board Sponsor\nDavid Demer, OST Sponsor\n\n\n\nCollaborators:\n\nWu-Jung Lee, University of Washington, Applied Physics Lab\nValentina Staneva, University of Washington, eScience Institute\nChris Bassett, University of Washington, Applied Physics Lab\nMike Ryan, contractor with NEFSC\nMonireh ‘Niki’ Dabaghchian, contractor with PIFSC\nDominic Bashford, affiliate with NWFSC\nElias Capriles, affiliate with SWFSC\nBrett Layman, affiliate with NEFSC\nAllison White, affiliate with SEFSC",
-    "crumbs": [
-      "Who We Are"
-    ]
   }
 ]

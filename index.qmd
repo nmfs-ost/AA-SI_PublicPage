@@ -18,7 +18,7 @@ NOAA collects active acoustic data from an increasingly diverse number of crewed
 
 We are currently meeting on a bi-weekly basis and engaging with OMAO, contractors, and other collaborators regularly
 
-<iframe src="https://calendar.google.com/calendar/embed?src=c_cc85073a8a0c8af360845b22f3d32b21aa8b80add5f07be7979cd5d14531bd1b%40group.calendar.google.com&amp;ctz=America%2FLos_Angeles" style="border: 0" width="800" height="600" frameborder="0" scrolling="no">
+<iframe src="https://calendar.google.com/calendar/embed?src=c_cc85073a8a0c8af360845b22f3d32b21aa8b80add5f07be7979cd5d14531bd1b%40group.calendar.google.com&amp;ctz=America%2FNew_York&amp;showTz=1" style="border: 0" width="800" height="600" frameborder="0" scrolling="no">
 
 </iframe>
 

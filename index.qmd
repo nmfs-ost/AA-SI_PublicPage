@@ -16,10 +16,31 @@ NOAA collects active acoustic data from an increasingly diverse number of crewed
 
 ## AA SI Meeting Schedule
 
-We are currently meeting on a bi-weekly basis and engaging with OMAO, contractors, and other collaborators regularly
+We are currently meeting on a bi-weekly basis and engaging with OMAO, contractors, and other collaborators regularly.
 
-<iframe src="https://calendar.google.com/calendar/embed?src=c_cc85073a8a0c8af360845b22f3d32b21aa8b80add5f07be7979cd5d14531bd1b%40group.calendar.google.com&amp;ctz=America%2FNew_York&amp;showTz=1" style="border: 0" width="800" height="600" frameborder="0" scrolling="no">
+<label for="calendar-timezone"><strong>Calendar timezone:</strong></label>
+<select id="calendar-timezone">
+  <option value="America/New_York">Eastern Time</option>
+  <option value="America/Chicago">Central Time</option>
+  <option value="America/Denver">Mountain Time</option>
+  <option value="America/Los_Angeles">Pacific Time</option>
+  <option value="America/Anchorage">Alaska Time</option>
+  <option value="Pacific/Honolulu">Hawaii Time</option>
+  <option value="Etc/UTC">UTC</option>
+</select>
 
+<iframe id="aa-si-calendar" src="https://calendar.google.com/calendar/embed?src=c_cc85073a8a0c8af360845b22f3d32b21aa8b80add5f07be7979cd5d14531bd1b%40group.calendar.google.com&amp;ctz=America%2FNew_York&amp;showTz=1" style="border: 0" width="800" height="600" frameborder="0" scrolling="no">
 </iframe>
 
-</iframe>
+<script>
+  (() => {
+    const calendar = document.getElementById("aa-si-calendar");
+    const timezoneSelect = document.getElementById("calendar-timezone");
+    const calendarId = "c_cc85073a8a0c8af360845b22f3d32b21aa8b80add5f07be7979cd5d14531bd1b%40group.calendar.google.com";
+
+    timezoneSelect.addEventListener("change", () => {
+      const timezone = encodeURIComponent(timezoneSelect.value);
+      calendar.src = `https://calendar.google.com/calendar/embed?src=${calendarId}&ctz=${timezone}&showTz=1`;
+    });
+  })();
+</script>
